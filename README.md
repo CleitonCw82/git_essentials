@@ -1,1 +1,3 @@
-# Esse é o readme do meu projet de exemplo
+# Esse é o readme do meu projeto de exemplo
+###### 
+Aqui ficará todo conmteúdo do projeto para estudo sobre git no módulo Git Essential
